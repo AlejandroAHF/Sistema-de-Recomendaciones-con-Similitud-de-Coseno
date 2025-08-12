@@ -8,17 +8,15 @@
 </head>
 <body>
     <div class="container">
-        <h1>Calculadora de Similitud de Coseno</h1>
-        <label for="vector1">Vector 1 (separado por comas)</label>
-        <input type="text" id="vector1" placeholder="Ej: 5,3,0,2">
+    <h1>Sistema de Recomendaciones</h1>
+    <label for="usuario">Preferencias del usuario (separadas por comas)</label>
+    <input type="text" id="usuario" placeholder="Ej: 5,3,0,2">
 
-        <label for="vector2">Vector 2 (separado por comas)</label>
-        <input type="text" id="vector2" placeholder="Ej: 4,0,1,5">
+    <button onclick="generarRecomendaciones()">Generar Recomendaciones</button>
 
-        <button onclick="calcularSimilitud()">Calcular Similitud</button>
-
-        <div class="resultado" id="resultado"></div>
-    </div>
+    <div class="resultado" id="resultado"></div>
+    <div class="recomendaciones" id="recomendaciones"></div>
+  </div>
 </body>
 <script src="./app.js"></script>
 </html>
